@@ -1,40 +1,46 @@
-# 👋 Hi, I'm Thiha Linn
+&#x20;\<h1 align="center">Hi 👋, I'm \<a href="[https://github.com/ThihaLinn-13](https://github.com/ThihaLinn-13)">Thiha Linn\</a>\</h1>
 
-### Full-Stack Developer
+\<h3 align="center">Full-Stack Developer | Java & Spring Boot 🇲🇲\</h3>
 
-Building scalable backend systems and modern web applications.
-
-**Java · Spring Boot · React · Angular · NestJS**
-
----
-
-### ⚡ Tech Stack
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,nestjs,nodejs,postgres,mysql,docker,git,linux](https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,nestjs,nodejs,postgres,mysql,docker,git,linux)" /> \</p>
-
----
-
-### 🚀 Featured Projects
-
-\<table>   \<tr>     \<td width="50%">       \<h3>🏢 Enterprise Management System\</h3>       \<p>Workflow management, approval processes and role-based access control.\</p>       \<sub>Java · Spring Boot · Angular\</sub>     \</td>     \<td width="50%">       \<h3>📱 Insurance Mini App\</h3>       \<p>Insurance purchasing platform with payment gateway integration.\</p>       \<sub>Spring Boot · Angular · REST API\</sub>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3>👥 Employee Management API\</h3>       \<p>RESTful backend with authentication, pagination and PostgreSQL.\</p>       \<sub>Java · Spring Boot · PostgreSQL\</sub>     \</td>     \<td width="50%">       \<h3>📲 Mobile Applications\</h3>       \<p>Cross-platform mobile application development.\</p>       \<sub>Expo · React Native · NestJS\</sub>     \</td>   \</tr> \</table>
-
----
-
-### 📊 GitHub Activity
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ThihaLinn-13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=ThihaLinn-13\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ThihaLinn-13&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ThihaLinn-13\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=ThihaLinn-13&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=ThihaLinn-13\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile views" />
 \</p>
 
----
+\<a target="\_blank">
+&#x20; \<img align="right" height="280" width="350" alt="Coding animation" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)">
+\</a>
 
-### 🌐 Connect
+- 💻 Full-Stack Developer focused on backend engineering and web applications.
+- 🔭 Experienced in building enterprise applications and REST APIs.
+- 🌱 Currently exploring AI/ML, DevOps and Cloud Technologies.
+- ⚙️ Working with Java, Spring Boot, React, Angular and NestJS.
+- 📱 Exploring mobile development with Expo & React Native.
+- 💬 Ask me about **Java, Spring Boot, REST APIs & Full-Stack Development**
+- 📫 Reach me at [**thihalinn0004@gmail.com**](mailto\:thihalinn0004@gmail.com)
+- 🌏 Based in Myanmar
 
-\<p align="left">   \<a href="[https://linkedin.com/in/thiha-linn](https://linkedin.com/in/thiha-linn)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:thihalinn0004\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<br clear="right"/>
+
+\<h3 align="center">🛠️ Languages and Tools\</h3>
+
+\<p align="center">
+&#x20; \<a href="[https://skillicons.dev](https://skillicons.dev)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,nestjs,nodejs,postgres,mysql,docker,git,github,linux,postman&perline=8](https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,nestjs,nodejs,postgres,mysql,docker,git,github,linux,postman\&perline=8)" />
+&#x20; \</a>
+\</p>
+
+\<h3 align="center">🤝 Connect with me\</h3>
+
+\<p align="center">   \<a href="[https://linkedin.com/in/thiha-linn](https://linkedin.com/in/thiha-linn)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/linkedin.png](https://img.icons8.com/color/48/linkedin.png)" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="mailto\:thihalinn0004\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" alt="Email" />   \</a>   \&nbsp;   \<a href="[https://github.com/ThihaLinn-13](https://github.com/ThihaLinn-13)" target="\_blank">     \<img src="[https://img.icons8.com/fluency/48/github.png](https://img.icons8.com/fluency/48/github.png)" alt="GitHub" />   \</a> \</p>
+
+\<h3 align="center">📊 GitHub Statistics\</h3>
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ThihaLinn-13&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ThihaLinn-13\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ThihaLinn-13&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ThihaLinn-13\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=ThihaLinn-13&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ThihaLinn-13\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 \<p align="center">
-&#x20; \<i>Always learning. Always building.\</i>
+&#x20; \<i>Building, learning, and improving every day. 🚀\</i>
 \</p>
